@@ -1,0 +1,11 @@
+# Levantamento de literatura: rotas de valorização de resíduos
+
+> 84 fontes sobre rotas de valorização de resíduos, com nível de confirmação e lacunas declaradas. Os números vêm de artigos, e cada um traz o grau de verificação.
+
+## Páginas
+- [Página inicial](https://projetoindustrial.github.io/levantamento-literatura-rotas/): fontes, nível de confirmação e lacunas
+
+## Aviso
+Os números vêm de artigos e cada um traz o grau de verificação; confirme na fonte antes de usar.
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
